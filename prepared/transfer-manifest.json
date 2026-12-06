@@ -2,9 +2,9 @@
   "version": 1,
   "hostname": "pet.hellotrip.kr",
   "site": "pet",
-  "candidate_report_sha256": "9aa7301be4b9a8932aaf76ef2dab6b9ee37bbab9cf39fe5c6f3ec96bea58cd68",
+  "candidate_report_sha256": "02060808c45bb87189c244b88a4cee762d525f3595b0b4c1305b79ebda404a08",
   "source_audit_sha256": "0f946fd8c6bbbbdc80212778a74718698a3cecb09fce17551c573dff5d4e6a3e",
-  "publication_receipt_sha256": "95dd051b14728cd360f9b9119136e6f5e4d58e07fa296113fc7988338dbffab1",
+  "publication_receipt_sha256": "6dd7da874b7fe96bd9abceeb73998f48cc799fb28dc0bf569b9c49a9981e4cfd",
   "parts": [
     {
       "name": "archive.tar.gz.00000.part",
@@ -14,16 +14,16 @@
     {
       "name": "archive.tar.gz.00001.part",
       "bytes": 67108864,
-      "sha256": "cee349c346694551dababd5badead881803100c5eb6a6cffdeb28a0ba12e560a"
+      "sha256": "d7d3909fbf257bbc666ccacb6188bde4d5bfb69adabda37f2e4e36c72c801f6c"
     },
     {
       "name": "archive.tar.gz.00002.part",
-      "bytes": 35626429,
-      "sha256": "f43b4159d09789a1c9c9b3f5e60a6cb41664789cc288d795b8b7fb38cd75c3f8"
+      "bytes": 35626428,
+      "sha256": "3e0a14b943cd008c9c09978bfe0d71a3c4f1c29223fe881dfabb23dfdc9e3dd8"
     }
   ],
   "part_max_bytes": 67108864,
-  "tar_sha256": "9a00584caa16f39f52873dd31e221285673208c42d584941afb6972ecccf5c52",
+  "tar_sha256": "9c1da2346a3075271df8d59c199805162d88dcb6c1990e0c001e40ead9e2a440",
   "tar_bytes": 1469972480,
   "approval_created": false,
   "publication_performed": false

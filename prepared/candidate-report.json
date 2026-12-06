@@ -7,7 +7,7 @@
   "source_manifest_html": 54207,
   "source_empty_directories": 0,
   "tar_bytes": 1469972480,
-  "tar_sha256": "9a00584caa16f39f52873dd31e221285673208c42d584941afb6972ecccf5c52",
+  "tar_sha256": "9c1da2346a3075271df8d59c199805162d88dcb6c1990e0c001e40ead9e2a440",
   "pins": {
     "/Users/daniel/side-projects/hellotrip/sites/site-domains.json": "d480da9c51fd81f896bb0090dfe8cc01b6a1a102f5c76e1b0b47f569fe1c03af",
     "/Users/daniel/side-projects/hellotrip/sites/pet/data/generated-manifest.json": "b9bb1aae7b9de53cf4b594fd060fddccb8b4c1c2eb020186ff3e342bd80c9acc",
@@ -28,7 +28,12 @@
     "/Users/daniel/side-projects/hellotrip/deployment/github-pages/share_card_overlay.py": "fc42e4a41db2d18c59620624ebbe01ef7af8daf615e11b9a1d6485d010c3df66",
     "/Users/daniel/side-projects/hellotrip/deployment/github-pages/guarded_share_card_overlay.py": "f48e2e37722942709e137d6c192dc25dc40eecc9785b322a8090d2201fba9ee6",
     "/Users/daniel/side-projects/hellotrip/docs/research/2026-11-17-pet-adsense/candidate-report.share.json": "fd428ea6bd597924cf50cd8e399feb1c76930e73175aad6b43c56829d09ccd93",
-    "/Users/daniel/side-projects/hellotrip/deployment/github-pages/archive_directories.py": "77ea7c486ee790a764b7489406f7bcf144e39c7a4c1001766dbddf0b4cad8519"
+    "/Users/daniel/side-projects/hellotrip/deployment/github-pages/archive_directories.py": "77ea7c486ee790a764b7489406f7bcf144e39c7a4c1001766dbddf0b4cad8519",
+    "/Users/daniel/side-projects/hellotrip/.private/releases/20261117/pet-adsense/prepared/candidate-report.json": "9aa7301be4b9a8932aaf76ef2dab6b9ee37bbab9cf39fe5c6f3ec96bea58cd68",
+    "/Users/daniel/side-projects/hellotrip/.private/releases/20261207-vet-floor/profile/vet-floor-correction.json": "72deaf37a5a85614154c6a5b383f4728825c6cea0ba00e560d475e80cf5b00fc",
+    "/Users/daniel/side-projects/hellotrip/.private/releases/20261207-vet-floor/scripts/patch_tar.py": "ef66f303f539193c21a12c7c6d58612e84564268b31cc11e731d1ed3d8704c97",
+    "/Users/daniel/side-projects/hellotrip/.private/releases/20261207-vet-floor/scripts/verify_tar.py": "9d80c3fe8410f49d7933e906d7c6fbf956330efae3bf40534929a0c1102751fd",
+    "/Users/daniel/side-projects/hellotrip/.private/releases/20261207-vet-floor/scripts/build_evidence.py": "e1a12c820dab56a142346d2d6d5f901a983c2ca85ea23e0d3550b39835c873e4"
   },
   "source_output_unchanged": true,
   "physical_tar_written": true,
@@ -61,8 +66,8 @@
       "/Users/daniel/side-projects/hellotrip/deployment/github-pages/pet_adsense_profile.py": "5e5a0b67aa793701865e2e306b3c169400ca21474f479c9916e927ef551def51"
     }
   },
-  "elapsed_seconds": 6.806708097457886,
-  "elapsed_scope": "sharing-card overlay phase only; parent producer duration retained separately",
+  "elapsed_seconds": 6.769959211349487,
+  "elapsed_scope": "vet address-floor correction overlay phase only (patch_tar.py); parent producer and sharing-card durations retained in their own blocks",
   "share_card_overlay": {
     "parent_catalog_sha256": "b28dcc559690c32ebafd66876b1891dab6db4b5951935db66fbf22884f172548",
     "parent_ordered_source_candidate_digest": "49e18e84174185db1ea982b2cc8ee53b516cfcbb4180b2bd4fb6948623ea7669",
@@ -104,5 +109,189 @@
     "parent_tar_sha256": "5563b678f50f380ff31aafb369e29233fbed34afc7424be0e67ff4ab78d9202a",
     "all_file_payloads_verified": true,
     "ordered_file_digest": "162cf8761d7213c436a64dd794abaf548de6b18c48333fe443c8d6fccbd87fa5"
+  },
+  "vet_address_correction_overlay": {
+    "parent_tar_sha256": "9a00584caa16f39f52873dd31e221285673208c42d584941afb6972ecccf5c52",
+    "parent_report_sha256": "9aa7301be4b9a8932aaf76ef2dab6b9ee37bbab9cf39fe5c6f3ec96bea58cd68",
+    "parent_receipt_sha256": "95dd051b14728cd360f9b9119136e6f5e4d58e07fa296113fc7988338dbffab1",
+    "parent_transfer_manifest_sha256": "6c2f7e3b92408a29e707cd152eac1214aa3ebeca8f59ad63dee78776e2e6493a",
+    "parent_elapsed_seconds": 6.806708097457886,
+    "parent_elapsed_scope": "sharing-card overlay phase only; parent producer duration retained separately",
+    "profile_sha256": "72deaf37a5a85614154c6a5b383f4728825c6cea0ba00e560d475e80cf5b00fc",
+    "hostname": "pet.hellotrip.kr",
+    "facility_path": "/동물병원/청담-고운-피부과-동물병원-b3b89cc397fd8736e6e0/",
+    "facility_label": "청담 고운 피부과 동물병원",
+    "before": "서울특별시 강남구 도산대로 537, RNF537 3층 (청담동)",
+    "after": "서울특별시 강남구 도산대로 537, RNF537 2층 (청담동)",
+    "method": "APFS clone of the exact parent TAR, then same-length in-place replacement of one ASCII digit (0x33 '3' -> 0x32 '2') at each located occurrence; TAR headers, member order, names, sizes, mtimes and modes are not rewritten",
+    "changed_members": 15,
+    "changed_bytes": 34,
+    "changed_bytes_by_form": {
+      "raw": 31,
+      "pct20": 2,
+      "plus": 1
+    },
+    "changed_bytes_by_context": {
+      "JSON-LD 구조화 데이터 (pct20)": 1,
+      "JSON-LD 구조화 데이터 (raw)": 10,
+      "검색 색인 assets/search.json (raw)": 1,
+      "속성 a[href] (pct20)": 1,
+      "속성 a[href] (plus)": 1,
+      "속성 button[data-copy] (raw)": 1,
+      "속성 meta[content] description (raw)": 1,
+      "속성 meta[content] og:description (raw)": 1,
+      "속성 meta[content] twitter:description (raw)": 1,
+      "화면 본문 <dd> (raw)": 1,
+      "화면 본문 <p> (raw)": 7,
+      "화면 본문 <small> (raw)": 8
+    },
+    "unchanged_files": 95768,
+    "directories": 54790,
+    "members": {
+      "assets/search.json": {
+        "before_sha256": "16ca5e8a16a8a21216fbd9dc4cad2bacc1bda6456cd296de680603d8162ee15f",
+        "after_sha256": "06ec61fcfe800912e3347736b1512e11fdc1ec55595893404ec718fad5683d0b",
+        "bytes_changed": 1
+      },
+      "동네/서울특별시/강남구/청담동/동물병원/index.html": {
+        "before_sha256": "66aaa5b2eb36765c7fd20203f93eaa3e97b73fb01cb648f203c7785739cc333c",
+        "after_sha256": "969c465cbdf51bbb05090e7d976bf7811c21035c1531004af7958d1cda7bcc23",
+        "bytes_changed": 1
+      },
+      "동물병원/VIP-반려동물-암센터-385ef31574c1e0b0b08c/index.html": {
+        "before_sha256": "95e1b2d4abe950caaf101fcb5a8e0c63a6587b230017468178d66283fa5d4c09",
+        "after_sha256": "76edbcb32c3453736db94d842837879b2d11bff0204d25621d56dfc57f25af0c",
+        "bytes_changed": 2
+      },
+      "동물병원/VIP동물의료센터-청담점-64286b8a9a9c47a5242e/index.html": {
+        "before_sha256": "ad4da37efc5fc24eb970bff13161edd7360523514c05816a847da80c30b9f7f4",
+        "after_sha256": "a90bbea9e1cbc59cab0129818d8ccf05798b1fe4519b9135d2bf3de2e5fe29a8",
+        "bytes_changed": 2
+      },
+      "동물병원/VIP동물한방재활의학센터by-Dr-신사경-2689364a733d48e91142/index.html": {
+        "before_sha256": "b9cef725a0119630ef947e38b153ca6eb43c1cb87f466262628de04c6b695a66",
+        "after_sha256": "6f4286a5ab79c91c3869f17e5f97e0641532cd9376b4637a9e0aa434350afc56",
+        "bytes_changed": 2
+      },
+      "동물병원/놀로동물행동클리닉-8e0d91fd6e4dae7164ac/index.html": {
+        "before_sha256": "1f60f64cda4e2f6c8529256a3ea8bb59e3b0b857998a11ef80fcabef32e27770",
+        "after_sha256": "6fd2a1cee502b982b735ef0f288f84c6e84af5c823719ce0ccf94d381e9dcb31",
+        "bytes_changed": 2
+      },
+      "동물병원/라퓨클레르-동물피부클리닉-4568d5e727da6d999aca/index.html": {
+        "before_sha256": "7844e57f69e2979a71ca9ebd50e04aab377928e1dabe95ddddd5495b0df1786c",
+        "after_sha256": "19c4f5873cf83798d9e3008e591e162452c4598dc400127f53f35f8d837f1811",
+        "bytes_changed": 2
+      },
+      "동물병원/서울/강남구/index.html": {
+        "before_sha256": "9d51a5fba82cb7f121359af7ea94dcbd4ff64b5cf5470b80fee6e1551ab2e860",
+        "after_sha256": "aeb33ddb1aa0c7ff34e2d98484ed663555b99b9006d940d6f468c59811f670d0",
+        "bytes_changed": 1
+      },
+      "동물병원/서울/페이지/9/index.html": {
+        "before_sha256": "1a322ff20cc33c234a7397d5da4996037c38ca4c69c92cc1d0769dd5c068b4d5",
+        "after_sha256": "38643319eebb3b56ed6bcdcdaa87684f1ab4c9041643a241b707f3cb5d063b26",
+        "bytes_changed": 1
+      },
+      "동물병원/일마레-동물-메디컬-센터-d16f6c730512ccacf8ea/index.html": {
+        "before_sha256": "4cf4abe5c5a86e1aeaad08c01f65c233f26acf61f401d9848cc90886f0be47ec",
+        "after_sha256": "2bf9fe827b143aa650344eff178d40b56e06f67c104b001d2bcd33b829f57b2d",
+        "bytes_changed": 2
+      },
+      "동물병원/청담-고운-피부과-동물병원-b3b89cc397fd8736e6e0/index.html": {
+        "before_sha256": "f3097f14a74b6d145ff3dc0c7e14c9f6aa1ff9747ece23154da6d59e642e6871",
+        "after_sha256": "7d97258cb361d54d74d1cbeaf678e764537131f5fd2a6db855b54d9886024214",
+        "bytes_changed": 12
+      },
+      "동물병원/청담-장튼튼내과동물병원-ec178629fedcb1a22ebe/index.html": {
+        "before_sha256": "8e4472d02c0d980875aeb62c7a2764b2a19ff3d764811033a3535189bc8aefaf",
+        "after_sha256": "a83e0e26528d0ede315f77e2cec2f34c7a6f493e1d2722c6ba6fee52a7a08b8a",
+        "bytes_changed": 2
+      },
+      "동물병원/청담리덴동물치과병원-126ed7dde05c420d592a/index.html": {
+        "before_sha256": "2e434d43d4c4eb2ed63c081e4e95ea22e0d727ef54ea33187faac2365cd2e3b6",
+        "after_sha256": "3e1b7b1c58f7eb1330427b0380f897320c6ccab94c36fd596efb0ba8f837e2c6",
+        "bytes_changed": 2
+      },
+      "지역/서울특별시-1100000000/동물병원/page/9/index.html": {
+        "before_sha256": "84e02af3783528630c76a9e9e564eac69a5f1dd578485198fc55a5bc611ad6c6",
+        "after_sha256": "6a746ba0fc66031db96069136af538fbc91cbada423fe13519fa11238d9d4b7b",
+        "bytes_changed": 1
+      },
+      "지역/서울특별시-강남구-1168000000/동물병원/index.html": {
+        "before_sha256": "e5a45803208e2aa76291090d96239a93413f5bf9e6d5aba2c2af6cd1fd02d200",
+        "after_sha256": "2db7819955c7ba5121988ab8aba9d5e6c5d4d56388e1d30b3826830d76bbc98e",
+        "bytes_changed": 1
+      }
+    },
+    "independent_readback": {
+      "raw_bytes_compared": 1469972480,
+      "differing_bytes": 34,
+      "all_differences_0x33_to_0x32": true,
+      "headers_byte_identical": 150573,
+      "header_checksum_failures": 0,
+      "address_form_counts_parent": {
+        "full-pct20-before": 2,
+        "full-pct20-keep5": 2,
+        "full-plus-before": 1,
+        "full-plus-keep5": 1,
+        "full-raw-before": 31,
+        "full-raw-keep5": 21,
+        "pct20-3": 2,
+        "pct20-5": 2,
+        "plus-3": 1,
+        "plus-5": 1,
+        "raw-3": 31,
+        "raw-5": 21
+      },
+      "address_form_counts_candidate": {
+        "full-pct20-after": 2,
+        "full-pct20-keep5": 2,
+        "full-plus-after": 1,
+        "full-plus-keep5": 1,
+        "full-raw-after": 31,
+        "full-raw-keep5": 21,
+        "pct20-2": 2,
+        "pct20-5": 2,
+        "plus-2": 1,
+        "plus-5": 1,
+        "raw-2": 31,
+        "raw-5": 21
+      },
+      "changed_html_only_meta_description_and_map_urls": true,
+      "changed_html_structure_identical": "h1, link count, internal link targets, assets, forms, JSON-LD block count and validity, tag counts",
+      "duplicate_title_description_groups_regex_unchanged": {
+        "title": {
+          "groups": 1326,
+          "pages": 2697,
+          "excess": 1371
+        },
+        "description": {
+          "groups": 1039,
+          "pages": 2288,
+          "excess": 1249
+        }
+      }
+    },
+    "source_audit_reused_unchanged": {
+      "sha256": "0f946fd8c6bbbbdc80212778a74718698a3cecb09fce17551c573dff5d4e6a3e",
+      "reason": "Every audited metric (h1, links, existing links, assets, forms, JSON-LD blocks, graph, html bytes, duplicate groups) is invariant under this one-digit text change; checked on all 14 changed HTML members and by exact title/description duplicate groups over all 54,207 HTML in both TARs",
+      "fresh_full_dom_reaudit": false
+    },
+    "parent_blocks_not_recomputed_on_new_tar": [
+      "share_card_overlay",
+      "directory_entries",
+      "pet_adsense",
+      "health_profile",
+      "documents_profile",
+      "pins (producer inputs of the parent)",
+      "capacity (recomputed values are identical because bytes and sizes are identical)"
+    ],
+    "local_source_output_touched": false,
+    "evidence_sha256": {
+      "evidence/patch-plan.json": "749409145a5fff7e3afa0e8c6c0ca6f8642ad71c63428ea876c2b200049559db",
+      "evidence/tar-comparison.json": "d72748f6e631006a85a30634c02f4e3e3ca6d0f83d7c9a731e155caec1f3e16e"
+    },
+    "publication_performed": false
   }
 }

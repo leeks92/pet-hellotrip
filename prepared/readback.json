@@ -2,11 +2,11 @@
   "state": "private_transport_bundle_verified",
   "actual_parts_readback": true,
   "publication_performed": false,
-  "transfer_manifest_sha256": "6c2f7e3b92408a29e707cd152eac1214aa3ebeca8f59ad63dee78776e2e6493a",
+  "transfer_manifest_sha256": "c7cae679eeb52506d46d9e802cd3321541d43dbbc3e48b82349eddcc34526e87",
   "hostname": "pet.hellotrip.kr",
   "site": "pet",
-  "tar_sha256": "9a00584caa16f39f52873dd31e221285673208c42d584941afb6972ecccf5c52",
+  "tar_sha256": "9c1da2346a3075271df8d59c199805162d88dcb6c1990e0c001e40ead9e2a440",
   "tar_bytes": 1469972480,
   "compressed_parts": 3,
-  "receiver_report_sha256": "fae411bfce2f17852d5df3f97dd2d05358841716c9b82ae498ebdef179ef10f8"
+  "receiver_report_sha256": "db951f56f389d963e41b5af0ebfc9eabb46e67ab4fc8b5f5e62bf016518acd29"
 }
